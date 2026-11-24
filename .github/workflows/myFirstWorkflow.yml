@@ -38,9 +38,9 @@ jobs:
     needs: [job1, job2, job3]
     runs-on: ubuntu-latest
     steps:
-    - name: Job for multiple dependencies
-      run: sleep 10
-    - name: Checking Runner info
-      run: sw_vers
+      - name: Job for multiple dependencies
+        run: sleep 10
+      - name: Checking Runner info
+        run: sw_vers
       
       
