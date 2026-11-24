@@ -36,7 +36,7 @@ jobs:
   job4:
     name: JOB4
     needs: [job1, job2, job3]
-    runs-on: windows-latest
+    runs-on: macos-latest
     steps:
     - name: Job for multiple dependencies
       run: sleep 10
