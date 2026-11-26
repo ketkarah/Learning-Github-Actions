@@ -28,7 +28,7 @@ jobs:
         name: single_file
         path: ./myartifact.txt
     - name: Upload from multiple paths
-      uses: actions/upload-artifact@5.0.0
+      uses: actions/upload-artifact@v7.0.2
       with: 
         name: multiple_paths_with_exclusions
         path: |
