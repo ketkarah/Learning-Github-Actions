@@ -45,14 +45,3 @@ jobs:
       run: |
         pwd
         ls -ltr
-    - name: Download single directory artifact
-      uses: actions/download-artifact@v8.0.2
-      with:
-        name: directory_files
-    - name: "Checking current directory post download"
-      run: |
-        pwd
-        ls -ltr
-  
-      
-      
