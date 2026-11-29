@@ -48,3 +48,5 @@ jobs:
       run: |
         pwd
         ls -ltr
+    - name: "Fail job"
+      run: exit 1
