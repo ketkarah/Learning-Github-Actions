@@ -49,5 +49,5 @@ jobs:
         name: single_file
     - name: "Referring Environment Variables"
       run: |
-        echo: ["INFO"] Running Deployment for $ENV_TYPE with user $APP_USER"
-        echo: ["INFO"] Once deployed application is accesible on port $APP_PORT."
+        echo "[INFO] Running Deployment for $ENV_TYPE with user $APP_USER"
+        echo "[INFO] Once deployed application is accesible on port $APP_PORT."
