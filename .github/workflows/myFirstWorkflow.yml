@@ -4,6 +4,8 @@ on:
     branches: 
       - main
       - dev
+  pull_request: 
+      - main
 env:
   ENV_TYPE: DEV
   APP_USER: thinknyx
