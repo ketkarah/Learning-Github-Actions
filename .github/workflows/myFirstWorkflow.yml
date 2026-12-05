@@ -74,6 +74,7 @@ jobs:
         run: echo "[INFO] Password for ${{ vars.USER }} is ${{ vars.PASSWORD }}."
     environment: 
       name: STAGING
+      
   production:
     name: PRODUCTION DEPLOYMENT
     runs-on: ubuntu-latest
