@@ -75,7 +75,7 @@ jobs:
     environment: 
       name: STAGING
   production:
-    name: STAGE DEPLOYMENT
+    name: PRODUCTION DEPLOYMENT
     runs-on: ubuntu-latest
     steps:
       - name: Referring Environment Variables
