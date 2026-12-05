@@ -71,7 +71,7 @@ jobs:
       - name: Referring Environment Variables
         run: echo "[INFO] Running deployment on ${{ vars.HOST }} using ${{ vars.USER }}."
       - name: Running Environment Secrets
-        run: echo "[INFO] Password for ${{ vars.USER }} is ${{ vars.PASSWORD }}."
+        run: echo "[INFO] Password for ${{ vars.USER }} is ${{ secrets.PASSWORD }}."
     environment: 
       name: STAGING
       
@@ -82,6 +82,6 @@ jobs:
       - name: Referring Environment Variables
         run: echo "[INFO] Running deployment on ${{ vars.HOST }} using ${{ vars.USER }}."
       - name: Running Environment Secrets
-        run: echo "[INFO] Password for ${{ vars.USER }} is ${{ vars.PASSWORD }}."
+        run: echo "[INFO] Password for ${{ vars.USER }} is ${{ secrets.PASSWORD }}."
     environment: 
       name: PRODUCTION
