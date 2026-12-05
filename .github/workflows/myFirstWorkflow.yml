@@ -53,4 +53,4 @@ jobs:
         echo "[INFO] Once deployed application is accesible on port $APP_PORT."
     - name: "Referring Repository Secret"
       run: |
-        echo: "[INFO] Application password is ${{ secrets.APP_PASSWORD }}"
+        echo "[INFO] Application password is ${{ secrets.APP_PASSWORD }}"
